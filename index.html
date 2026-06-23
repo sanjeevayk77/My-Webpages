@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in HTML</title>
+</head>
+<body>
+
+    <h2>Forms in HTML</h2>
+
+    <form action="">
+
+        <label for="fname">First Name:</label>
+        <input type="text" minlength="5" maxlength="12" required id="fname" value="Sanjeev"/>   
+        <label for="mname">Middle Name:</label>
+        <input type="text" minlength="5" maxlength="12" required id="mname" disabled/>
+        <label for="lname">Last Name:</label>
+        <input type="text" minlength="5" maxlength="12" required id="lname" placeholder="Enter your Last Name"/>
+        <br> <br>
+        <label for="">Your Age:</label>
+        <input type="number" min="10" max="99" required/>
+        <br><br>
+        <label for="">Your Email</label>
+        <input type="email" required />
+        <br><br>
+        <label for="">Date of Registration:</label>
+        <input type="date" required />
+        <br><br>
+        <label for="">Enter Username:</label>
+        <input type="text" required />
+        <br><br>
+        <label for="">Enter Password:</label>
+        <input type="password" required/>
+
+        <br><br>
+
+        <p>Enter Your Shirt Size:</p>
+        <input type="radio" name="shirtsize" id="small"/><label for="small">Small</label>
+        <input type="radio" name="shirtsize" id="medium" checked/><label for="medium">Medium</label>
+        <input type="radio" name="shirtsize" id="large"/><label for="large">Large</label>
+
+        <br><br>
+
+        <p>Select your known languages:</p>
+        <input type="checkbox" name="language" id="kannada" checked/><label for="kannada">Kannada</label>
+        <input type="checkbox" name="language" id="english" /><label for="english">English</label>
+        <input type="checkbox" name="language" id="hindi" /><label for="hindi">Hindi</label>
+        <input type="checkbox" name="language" id="telugu" /><label for="telugu">Telugu</label>
+        <input type="checkbox" name="language" id="tamil" /><label for="tamil">Tamil</label>
+
+
+        <br><br>
+        <label for="clr">Please the color for your Shirt:</label>
+        <input type="color" id="clr">
+
+        <br><br>
+
+        <label for="payment">Please select your Payment Option:</label>
+        <select name="pmt" id="payment">
+            <option value=""></option>
+            <option value="gpay">GooglePay</option>
+            <option value="ppay">PhonePe</option>
+            <option value="bupi">Bhim UPI</option>
+            <option value="cod">Cash On Delivery</option>
+        </select>
+        <br><br>
+        <label for="comment">Please provide your valuable Feedback:</label>
+        <!-- <input type="text"> -->
+         <textarea name="cmt" id="comment" rows="5" cols="30" placeholder="Please write the Comment here"></textarea>
+         <br><br>
+         
+         <input type="Reset">
+         <input type="Submit">
+         
+    </form>
+  
+</body>
+</html>
